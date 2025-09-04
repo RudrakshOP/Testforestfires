@@ -1,0 +1,9 @@
+numpy
+pandas 
+matplotlib
+ipykernel
+lxml
+html5lib
+seaborn
+scikit-learn
+Flask
